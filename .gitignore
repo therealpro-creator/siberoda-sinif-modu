@@ -1,0 +1,4 @@
+.venv/
+__pycache__/
+sinif_modu/build/
+tests/ekran/

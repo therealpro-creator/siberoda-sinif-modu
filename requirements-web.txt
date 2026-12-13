@@ -1,0 +1,3 @@
+-r requirements.txt
+pygbag==0.9.3
+pygbag-selfhost @ git+https://github.com/therealpro-creator/pygbag-selfhost@v0.1.0

@@ -1,0 +1,243 @@
+{
+  "ad": "9-10. Sınıflar · Temel Siber Güvenlik",
+  "kartlar": [
+    {
+      "tur": "eposta",
+      "gonderen": "basvuru@ogrenci-burs-merkezi.net",
+      "konu": "TEBRİKLER! 5.000 TL öğrenim bursu kazandınız",
+      "govde": [
+        "Sevgili öğrencimiz,",
+        "Başvurunuz değerlendirildi ve burs almaya hak kazandınız!",
+        "Bursun hesabınıza yatması için 24 saat içinde aşağıdaki",
+        "bağlantıdan e-Devlet şifrenizle giriş yapın.",
+        "",
+        "  >> burs-odeme-onay.com/giris <<"
+      ],
+      "dogru": "tehlikeli",
+      "bayraklar": [
+        {
+          "alan": "gonderen",
+          "aciklama": "Resmi kurumlar .gov.tr ya da .meb.gov.tr adresinden yazar; bu adres sahte."
+        },
+        {
+          "alan": "konu",
+          "aciklama": "Hiç başvurmadığın bir burs için gerçek olamayacak kadar büyük bir ödül vaadi."
+        },
+        {
+          "alan": "govde",
+          "aciklama": "Acele ettiriyor ve e-Devlet şifreni istiyor. Şifreni kimse e-postayla istemez."
+        }
+      ],
+      "aciklama": "Bu bir oltalama e-postası. Ödül vaadi + acele + şifre isteği = tehlike."
+    },
+    {
+      "tur": "sms",
+      "gonderen": "OKULUMUZ",
+      "mesaj": "Sayın veli, yarın (Cuma) kar yağışı nedeniyle okulumuzda eğitime ara verilmiştir. Bilgilerinize sunarız.",
+      "dogru": "guvenli",
+      "bayraklar": [],
+      "aciklama": "Kurumun kayıtlı adıyla gelen, bağlantı ya da bilgi istemeyen bir duyuru. Güvenli görünüyor."
+    },
+    {
+      "tur": "sms",
+      "gonderen": "+90 539 412 77 06",
+      "mesaj": "Kargonuz adres eksikliği nedeniyle teslim edilemedi. 2 TL gümrük ücretini ödemezseniz iade edilecek: kargo-takip-tr.co/odeme",
+      "dogru": "tehlikeli",
+      "bayraklar": [
+        {
+          "alan": "gonderen",
+          "aciklama": "Kargo firmaları kişisel bir cep numarasından mesaj atmaz."
+        },
+        {
+          "alan": "mesaj",
+          "aciklama": "Küçük bir ücret ve sahte bağlantıyla kart bilgilerini çalmaya çalışıyor."
+        }
+      ],
+      "aciklama": "Bu bir SMS dolandırıcılığı. Kargonu firmanın kendi uygulamasından ya da sitesinden kontrol et."
+    },
+    {
+      "tur": "durum",
+      "soru": "Yeni bir hesap açıyorsun. Hangisi en güçlü şifre?",
+      "secenekler": [
+        {
+          "metin": "Ahmet2009",
+          "dogru": false
+        },
+        {
+          "metin": "12345678",
+          "dogru": false
+        },
+        {
+          "metin": "Mavi-Kalem-Deniz-47!",
+          "dogru": true
+        },
+        {
+          "metin": "sifre",
+          "dogru": false
+        }
+      ],
+      "aciklama": "Uzun, tahmin edilemeyen kelimeler + sayı + işaret. Adın, doğum yılın ya da sıralı rakamlar kolay tahmin edilir."
+    },
+    {
+      "tur": "web",
+      "adres": "http://instagram-giris-dogrulama.com/login",
+      "baslik": "Instagram · Hesabınızı doğrulayın",
+      "govde": [
+        "Hesabınız topluluk kurallarını ihlal ettiği için",
+        "24 saat içinde kapatılacak. Kapatılmaması için",
+        "giriş bilgilerinizi hemen doğrulayın."
+      ],
+      "form": true,
+      "dogru": "tehlikeli",
+      "bayraklar": [
+        {
+          "alan": "adres",
+          "aciklama": "Gerçek adres instagram.com'dur. Bu alan adı sahte, 'http' ile başlaması da güvensiz."
+        },
+        {
+          "alan": "govde",
+          "aciklama": "Hesabın kapanacak diye korkutup acele ettiriyor."
+        },
+        {
+          "alan": "form",
+          "aciklama": "Sahte sayfaya yazılan şifre doğrudan dolandırıcıya gider."
+        }
+      ],
+      "aciklama": "Bu sahte bir giriş sayfası. Şifreni sadece adresini kendin yazdığın resmi sitelere gir."
+    },
+    {
+      "tur": "eposta",
+      "gonderen": "duyuru@okulumuz.k12.tr",
+      "konu": "Veli toplantısı tarihi",
+      "govde": [
+        "Sayın velimiz,",
+        "Dönem sonu veli toplantımız 12 Aralık Cuma günü",
+        "saat 14.00'te okul konferans salonunda yapılacaktır.",
+        "",
+        "Bu e-posta herhangi bir bağlantı veya şifre istemez."
+      ],
+      "dogru": "guvenli",
+      "bayraklar": [],
+      "aciklama": "Tanıdık kurum adresi, bağlantı yok, bilgi istemiyor. Bu e-posta güvenli görünüyor."
+    },
+    {
+      "tur": "durum",
+      "soru": "Bir arkadaşın yazıyor: 'Telefonuna yanlışlıkla 6 haneli bir kod gönderdim, bana söyler misin?' Ne yaparsın?",
+      "secenekler": [
+        {
+          "metin": "Arkadaşım olduğu için hemen söylerim",
+          "dogru": false
+        },
+        {
+          "metin": "Kodu söylemem; arkadaşımı telefonla arayıp gerçekten o mu diye sorarım",
+          "dogru": true
+        },
+        {
+          "metin": "Kodun sadece yarısını söylerim",
+          "dogru": false
+        }
+      ],
+      "aciklama": "Doğrulama kodu hesabının anahtarıdır, kimseyle paylaşılmaz. Ele geçirilmiş bir hesap arkadaşın gibi yazabilir."
+    },
+    {
+      "tur": "sms",
+      "gonderen": "+90 552 318 40 19",
+      "mesaj": "TEBRIKLER! Hattiniza 50 GB HEDIYE internet tanimlandi. Hediyeniz silinmeden once 1 saat icinde onaylayin: operatr-hediye.com/onay",
+      "dogru": "tehlikeli",
+      "bayraklar": [
+        {
+          "alan": "gonderen",
+          "aciklama": "Operatörler kampanya mesajını kendi adıyla gönderir, rastgele bir cep numarasından değil."
+        },
+        {
+          "alan": "mesaj",
+          "aciklama": "Ödül + 1 saat süre + sahte adres (operatr-hediye.com). Tıklarsan bilgilerin ya da paran çalınabilir."
+        }
+      ],
+      "aciklama": "Bu bir SMS dolandırıcılığı. Kampanyaları operatörünün kendi uygulamasından kontrol et."
+    },
+    {
+      "tur": "durum",
+      "soru": "Okul bahçesinde üzerinde 'Sınav Cevapları' yazan bir USB bellek buldun. Ne yaparsın?",
+      "secenekler": [
+        {
+          "metin": "Hemen kendi bilgisayarıma takıp bakarım",
+          "dogru": false
+        },
+        {
+          "metin": "Okul bilgisayarına takarım, orası nasılsa korunuyor",
+          "dogru": false
+        },
+        {
+          "metin": "Takmadan öğretmenime ya da okul idaresine veririm",
+          "dogru": true
+        },
+        {
+          "metin": "Arkadaşıma veririm, o baksın",
+          "dogru": false
+        }
+      ],
+      "aciklama": "Bulunan USB'ler zararlı yazılım taşıyabilir. Tanımadığın belleği hiçbir bilgisayara takma, yetkiliye teslim et."
+    },
+    {
+      "tur": "web",
+      "adres": "https://www.turkiye.gov.tr",
+      "baslik": "e-Devlet Kapısı · Giriş",
+      "govde": [
+        "T.C. Kimlik numaranız ve e-Devlet şifrenizle",
+        "giriş yapabilirsiniz."
+      ],
+      "form": true,
+      "dogru": "guvenli",
+      "bayraklar": [],
+      "aciklama": "Adres turkiye.gov.tr ve https ile başlıyor. Adresi kendin yazdıysan burada giriş yapmak güvenli."
+    },
+    {
+      "tur": "eposta",
+      "gonderen": "ayse.ogretmen.okul@gmai1.com",
+      "konu": "ACİL: Yarınki ödev listesi",
+      "govde": [
+        "Merhaba çocuklar,",
+        "Yarınki ödevler ekteki dosyada. Bu akşam mutlaka",
+        "indirip açın, yoksa ödeviniz eksik sayılacak.",
+        "",
+        "  Ek: Odev_Listesi.pdf.exe"
+      ],
+      "dogru": "tehlikeli",
+      "bayraklar": [
+        {
+          "alan": "gonderen",
+          "aciklama": "gmail değil gmai1 yazıyor (l yerine 1). Tanıdık bir adrese benzetilmiş sahte bir adres."
+        },
+        {
+          "alan": "konu",
+          "aciklama": "'ACİL' ve tehdit: düşünmeden açman için acele ettiriyor."
+        },
+        {
+          "alan": "govde",
+          "aciklama": "Dosya .pdf.exe ile bitiyor: PDF değil, bir program. Açarsan bilgisayara zararlı yazılım bulaşabilir."
+        }
+      ],
+      "aciklama": "Tanıdık birinden geliyor gibi görünse de sahte. Beklemediğin ekleri açmadan önce öğretmenine sor."
+    },
+    {
+      "tur": "durum",
+      "soru": "AVM'de şifresiz, herkese açık 'Ucretsiz_WiFi' ağına bağlandın. Hangisi en güvenli davranış?",
+      "secenekler": [
+        {
+          "metin": "Bankacılık uygulamasına girip bakiyeme bakarım",
+          "dogru": false
+        },
+        {
+          "metin": "Şifre gerektiren hiçbir hesaba girmem, sadece haber okurum",
+          "dogru": true
+        },
+        {
+          "metin": "e-Devlet'e girip belgelerimi indiririm",
+          "dogru": false
+        }
+      ],
+      "aciklama": "Açık ağlarda trafiğin başkalarınca izlenebilir; sahte ağ da olabilir. Önemli işler için mobil veri kullan."
+    }
+  ]
+}

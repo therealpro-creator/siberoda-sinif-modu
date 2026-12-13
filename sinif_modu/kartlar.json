@@ -1,0 +1,435 @@
+{
+  "ad": "9-10. Sınıflar · Lise Seviyesi",
+  "kartlar": [
+    {
+      "tur": "web",
+      "adres": "https://www.turkiye.gov.tr.oturum-ac.com/giris",
+      "baslik": "e-Devlet Kapısı · Giriş",
+      "govde": [
+        "T.C. Kimlik numaranız ve e-Devlet şifrenizle",
+        "giriş yapabilirsiniz."
+      ],
+      "form": true,
+      "dogru": "tehlikeli",
+      "bayraklar": [
+        {
+          "alan": "adres",
+          "aciklama": "Sitenin sahibi ilk / işaretinden hemen önceki kısımdır: oturum-ac.com. Baştaki turkiye.gov.tr süs. https de sitenin dürüst olduğunu göstermez."
+        },
+        {
+          "alan": "form",
+          "aciklama": "Sayfa gerçeğinin kopyası olsa da buraya yazılan şifre oturum-ac.com'un sahibine gider."
+        }
+      ],
+      "aciklama": "Sahte sayfa gerçeğinin birebir kopyası olabilir, kilit işareti de olabilir. Ele veren tek şey adrestir."
+    },
+    {
+      "tur": "bulmaca",
+      "etiket": "BULMACA",
+      "soru": "Ele geçirilen notta her harf aynı sayıda ileri kaydırılmış. Saldırganın hedefi ne?",
+      "kanit": [
+        [
+          "Not:  W Y R Y G Y"
+        ],
+        [
+          "A B C D E F G H I J K L M N O P Q R S T U V W X Y Z"
+        ]
+      ],
+      "secenekler": [
+        {
+          "metin": "KAMARA",
+          "dogru": false
+        },
+        {
+          "metin": "TABAKA",
+          "dogru": false
+        },
+        {
+          "metin": "SUNUCU",
+          "dogru": true
+        },
+        {
+          "metin": "KASABA",
+          "dogru": false
+        }
+      ],
+      "ipucu": "Kaç harf kaydığını bilmen gerekmez: ilk iki harfin arası şifreliyken de değişmez. W ile Y arası 2 harf.",
+      "aciklama": "Her harf 4 ileri kaymış: WYRYGY = SUNUCU. Buna Sezar şifresi denir; 25 olasılık denenince kırıldığı için bugün güvenli değildir."
+    },
+    {
+      "tur": "bulmaca",
+      "etiket": "BULMACA",
+      "soru": "Okul sisteminin giriş kayıtları. Hangi hesap ele geçirilmiş olabilir?",
+      "kanit": [
+        [
+          "Saat",
+          "Hesap",
+          "Bağlanan adres",
+          "Sonuç"
+        ],
+        [
+          "08.01",
+          "ogr11",
+          "198.51.100.7",
+          "başarısız"
+        ],
+        [
+          "08.02",
+          "ogr12",
+          "198.51.100.7",
+          "başarısız"
+        ],
+        [
+          "08.03",
+          "ogr13",
+          "198.51.100.7",
+          "başarılı"
+        ],
+        [
+          "08.05",
+          "ogr14",
+          "203.0.113.5",
+          "3 başarısız, 1 başarılı"
+        ]
+      ],
+      "secenekler": [
+        {
+          "metin": "ogr14, çünkü şifreyi üç kez yanlış girmiş",
+          "dogru": false
+        },
+        {
+          "metin": "ogr11, çünkü ilk onu denemişler",
+          "dogru": false
+        },
+        {
+          "metin": "ogr13, aynı adres başkalarını da denemiş",
+          "dogru": true
+        },
+        {
+          "metin": "Hiçbiri, girişler doğru şifreyle yapılmış",
+          "dogru": false
+        }
+      ],
+      "ipucu": "Hesap adına değil, bağlanan adrese bak. Bir kişi neden art arda farklı hesapları denesin?",
+      "aciklama": "Aynı adres sırayla farklı hesapları denemiş, ogr13'te tutturmuş. ogr14 tek hesapta şifresini unutmuş gibi duruyor. Buna parola püskürtme denir."
+    },
+    {
+      "tur": "eposta",
+      "gonderen": "bilgi@okulumuz.k12.tr",
+      "konu": "ACİL: Okul şifrenizi bugün değiştirin",
+      "govde": [
+        "Okul sisteminde bir güvenlik sorunu bulundu.",
+        "Tarayıcınıza okulun adresini kendiniz yazarak girin ve",
+        "şifrenizi değiştirin. Bu e-postada bağlantı yoktur.",
+        "",
+        "Emin değilseniz önce müdür yardımcısına sorun."
+      ],
+      "dogru": "guvenli",
+      "bayraklar": [],
+      "aciklama": "Acele ettiren her mesaj sahte değildir. Adres okulun, bağlantı yok, bilgi istemiyor ve başka yoldan doğrulamanı söylüyor."
+    },
+    {
+      "tur": "durum",
+      "soru": "Gece telefonuna art arda 'Giriş yapan sen misin?' bildirimi geliyor. Sen hiçbir yere girmiyorsun. Ne yaparsın?",
+      "secenekler": [
+        {
+          "metin": "Birini onaylarım, bildirimler kesilince uyurum",
+          "dogru": false
+        },
+        {
+          "metin": "Reddederim ve şifremi hemen değiştiririm",
+          "dogru": true
+        },
+        {
+          "metin": "Reddederim, hesabım korunduğu için bir şey yapmam",
+          "dogru": false
+        },
+        {
+          "metin": "Bildirimleri kapatırım, sistem hatası olmalı",
+          "dogru": false
+        }
+      ],
+      "aciklama": "Bildirim geliyorsa biri şifreni zaten biliyor; onu durduran tek şey senin onayın. Reddetmek yetmez, şifre değişmeli."
+    },
+    {
+      "tur": "durum",
+      "soru": "Bir program indirdin. Dosyanın SHA-256 özeti (parmak izi) sitede yazanla aynı. Bu neyi kanıtlar?",
+      "secenekler": [
+        {
+          "metin": "Programda virüs olmadığını",
+          "dogru": false
+        },
+        {
+          "metin": "Siteyi gerçek şirketin yönettiğini",
+          "dogru": false
+        },
+        {
+          "metin": "Programı herkesin güvenle kullandığını",
+          "dogru": false
+        },
+        {
+          "metin": "Dosyanın inerken değişmediğini",
+          "dogru": true
+        }
+      ],
+      "aciklama": "Özet, dosyanın sitedekiyle aynı olduğunu gösterir. Site ele geçirildiyse saldırgan hem dosyayı hem özeti değiştirmiş olabilir."
+    },
+    {
+      "tur": "bulmaca",
+      "etiket": "BULMACA",
+      "soru": "Saldırgan bütün olasılıkları tek tek deniyor. Hangi şifreyi bulması en uzun sürer?",
+      "kanit": [
+        [
+          "Şifre",
+          "Kullanılan karakterler"
+        ],
+        [
+          "8 karakter",
+          "yalnız rakam (10 çeşit)"
+        ],
+        [
+          "5 karakter",
+          "büyük harf, küçük harf, rakam (62 çeşit)"
+        ],
+        [
+          "7 karakter",
+          "yalnız küçük harf (26 çeşit)"
+        ],
+        [
+          "6 karakter",
+          "yalnız küçük harf (26 çeşit)"
+        ]
+      ],
+      "secenekler": [
+        {
+          "metin": "8 rakam",
+          "dogru": false
+        },
+        {
+          "metin": "5 karışık karakter",
+          "dogru": false
+        },
+        {
+          "metin": "7 küçük harf",
+          "dogru": true
+        },
+        {
+          "metin": "6 küçük harf",
+          "dogru": false
+        }
+      ],
+      "ipucu": "Olasılık = çeşit sayısının, uzunluk kadar kendisiyle çarpımı. 62 x 62 x 62 x 62 x 62, yaklaşık 900 milyon.",
+      "aciklama": "7 küçük harf yaklaşık 8 milyar olasılık, 5 karışık karakter 900 milyon. Uzunluk çoğu zaman karışıklıktan önemlidir."
+    },
+    {
+      "tur": "bulmaca",
+      "etiket": "BULMACA",
+      "soru": "Windows programları MZ harfleriyle başlar. Hangi dosya aslında bir program?",
+      "kanit": [
+        [
+          "Dosya",
+          "İlk baytları (A = 41, B = 42 ... I = 49, J = 4A ... O = 4F, P = 50)"
+        ],
+        [
+          "foto.png",
+          "89 50 4E 47"
+        ],
+        [
+          "odev.pdf",
+          "4D 5A 90 00"
+        ],
+        [
+          "notlar.txt",
+          "4D 45 52 48"
+        ],
+        [
+          "sunum.pptx",
+          "50 4B 03 04"
+        ]
+      ],
+      "secenekler": [
+        {
+          "metin": "notlar.txt",
+          "dogru": false
+        },
+        {
+          "metin": "odev.pdf",
+          "dogru": true
+        },
+        {
+          "metin": "foto.png",
+          "dogru": false
+        },
+        {
+          "metin": "sunum.pptx",
+          "dogru": false
+        }
+      ],
+      "ipucu": "Önce M'yi bul: J = 4A, K = 4B, L = 4C... Sonra P = 50'den Z'ye kadar say. 9'dan sonra A gelir.",
+      "aciklama": "M = 4D, Z = 5A, yani odev.pdf bir program. notlar.txt de M ile başlıyor ama MERH yazıyor. Uzantı değişir, dosyanın içi yalan söylemez."
+    },
+    {
+      "tur": "durum",
+      "soru": "Bilgisayarında dosyalar tek tek açılmaz oluyor, ekranda para isteyen bir not var. Yedek diskin çekmecede. İlk ne yaparsın?",
+      "secenekler": [
+        {
+          "metin": "İnterneti kesip bir yetkiliye haber veririm",
+          "dogru": true
+        },
+        {
+          "metin": "Yedek diski takıp dosyalarımı kurtarırım",
+          "dogru": false
+        },
+        {
+          "metin": "İnternetten virüs temizleyici indiririm",
+          "dogru": false
+        },
+        {
+          "metin": "Parayı öder, dosyalarımı geri alırım",
+          "dogru": false
+        }
+      ],
+      "aciklama": "Bu fidye yazılımı. Önce yayılması durdurulur. Yedek diski şimdi takarsan o da şifrelenir; önce bilgisayar temizlenir."
+    },
+    {
+      "tur": "bulmaca",
+      "etiket": "OLAY 1/3 · Tuzak",
+      "soru": "Kulübün hesabı çalındı! Hesabın sahibi dört bağlantıya tıklamış. Şifre hangi saatte çalındı?",
+      "kanit": [
+        [
+          "Saat",
+          "Mesajda görünen",
+          "Gerçekte açılan adres"
+        ],
+        [
+          "09.00",
+          "okulumuz.k12.tr/not",
+          "not.okulumuz.k12.tr"
+        ],
+        [
+          "09.10",
+          "okulumuz.k12.tr/giris",
+          "okulumuz.k12.tr.giris.net"
+        ],
+        [
+          "09.20",
+          "Buraya tıkla",
+          "okulumuz.k12.tr/duyuru"
+        ],
+        [
+          "09.30",
+          "okul-odev",
+          "okulumuz.k12.tr/odev"
+        ]
+      ],
+      "secenekler": [
+        {
+          "metin": "09.00",
+          "dogru": false
+        },
+        {
+          "metin": "09.10",
+          "dogru": true
+        },
+        {
+          "metin": "09.20",
+          "dogru": false
+        },
+        {
+          "metin": "09.30",
+          "dogru": false
+        }
+      ],
+      "ipucu": "Sitenin sahibi adresin sonuna bakılarak anlaşılır. / işareti varsa ondan öncesine bak.",
+      "aciklama": "09.10'da açılan sitenin sahibi giris.net. not.okulumuz.k12.tr ise sonu okulumuz.k12.tr olduğu için okulun. Şimdi saldırganın girişini bulalım."
+    },
+    {
+      "tur": "bulmaca",
+      "etiket": "OLAY 2/3 · İz",
+      "soru": "Şifre 09.10'da çalındı. Hesap sahibi yalnız okuldan ve telefonundan giriyor. Saldırgan ne zaman girdi?",
+      "kanit": [
+        [
+          "Saat",
+          "Bağlanan adres",
+          "Cihaz (bağlananın söylediği)"
+        ],
+        [
+          "08.50",
+          "192.0.2.14",
+          "okul bilgisayarı"
+        ],
+        [
+          "09.05",
+          "198.51.100.8",
+          "sahibinin telefonu"
+        ],
+        [
+          "09.40",
+          "203.0.113.3",
+          "okul bilgisayarı"
+        ],
+        [
+          "09.55",
+          "198.51.100.8",
+          "yeni telefon"
+        ]
+      ],
+      "secenekler": [
+        {
+          "metin": "08.50",
+          "dogru": false
+        },
+        {
+          "metin": "09.05",
+          "dogru": false
+        },
+        {
+          "metin": "09.40",
+          "dogru": true
+        },
+        {
+          "metin": "09.55",
+          "dogru": false
+        }
+      ],
+      "ipucu": "Cihaz adını bağlanan taraf kendi söyler, yalan olabilir. Bağlanan adresleri karşılaştır.",
+      "aciklama": "Saldırgan okul bilgisayarı gibi görünmüş ama okulun adresi 192.0.2.14. Onunki 203.0.113.3; bu bilgi son adımda lazım!"
+    },
+    {
+      "tur": "bulmaca",
+      "etiket": "OLAY 3/3 · Sıradaki hedef",
+      "soru": "Saldırgan notunu, adresinin son sayısı kadar ileri kaydırarak şifrelemiş. Sıradaki hedefi kim?",
+      "kanit": [
+        [
+          "Saldırganın adresi:  203.0.113.3"
+        ],
+        [
+          "Not:  P X G X U"
+        ],
+        [
+          "A B C D E F G H I J K L M N O P Q R S T U V W X Y Z"
+        ]
+      ],
+      "secenekler": [
+        {
+          "metin": "KULUP",
+          "dogru": false
+        },
+        {
+          "metin": "MEMUR",
+          "dogru": false
+        },
+        {
+          "metin": "KUTUP",
+          "dogru": false
+        },
+        {
+          "metin": "MUDUR",
+          "dogru": true
+        }
+      ],
+      "ipucu": "Adresin son sayısı 3. Şifreyi çözmek için her harfi 3 geri götür.",
+      "aciklama": "Sıradaki hedef müdürün hesabı: MUDUR. Olay çözüldü! Kulüp hesabının şifresi değişmeli, iki adımlı doğrulama açılmalı, müdür uyarılmalı."
+    }
+  ]
+}
